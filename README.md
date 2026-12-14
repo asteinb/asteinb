@@ -1,9 +1,11 @@
 # Hi!
 
 I'm Alex Steinberg, a **Senior Software Engineer** with experience in distributed systems, developer infrastructure, and LLM/AI platforms.
-I'm just outside Boston and open to senior/staff roles (on-site, hybrid, or remote)
+I'm just outside Boston and open to senior/staff roles (on-site, hybrid, or remote).
 
 To get in touch, ping me on [LinkedIn](https://www.linkedin.com/in/a-steinberg).
+
+Note that most of my work doesn't show up in this profile (with the exception of Bazel work at Google) as I was doing it outside of Github.
 
 ## Stuff I've Done
 
